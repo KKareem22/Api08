@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="E_Commerce_Talabat.Api/E_Commerce_Talabat.Api.csproj" />
+  <Project Path="E_Commerce_Talabat.Application/E_Commerce_Talabat.Application.csproj" />
+  <Project Path="E_Commerce_Talabat.Domain/E_Commerce_Talabat.Domain.csproj" />
+  <Project Path="E_Commerce_Talabat.Infrastructure/E_Commerce_Talabat.Infrastructure.csproj" />
 </Solution>
